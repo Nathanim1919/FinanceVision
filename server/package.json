@@ -5,9 +5,9 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "start": "node init && nodemon index.js",
+    "start": "nodemon index.js",
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "node init && npm install"
+    "build": "npm install"
   },
   "engines": {
     "node": "20.11.0"
